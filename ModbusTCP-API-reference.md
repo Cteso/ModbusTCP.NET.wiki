@@ -80,7 +80,7 @@ Constant for exception send failt.
 
 ## Events
 
-#### ModbusTCP.Master.ResponseData
+`ModbusTCP.Master.ResponseData`
 
 Response data event. This event is called when new data arrives
 
@@ -92,7 +92,7 @@ Response data event. This event is called when new data arrives
 
 ---
 
-#### ModbusTCP.Master.ExceptionData
+`ModbusTCP.Master.ExceptionData`
 
 Exception data event. This event is called when the data is incorrect
 
